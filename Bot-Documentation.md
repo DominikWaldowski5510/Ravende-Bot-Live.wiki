@@ -29,12 +29,12 @@
 ## [Give Role]
 * Command: !giverole
 * Syntax: !giverole {@username} {Rank Name}
-* Tip: Ranks are Case Sensitive!
+* Tip: Ranks are Case Sensitive! - Restricted based on your role.
 
 ## [Remove Role]
 * Command: !removerole
 * Syntax: !removerole{@username} {Rank Name}
-* Tip: Ranks are Case Sensitive!
+* Tip: Ranks are Case Sensitive! - Restricted based on your role.
 
 # Bot Functions
 
