@@ -35,3 +35,25 @@
 * Command: !removerole
 * Syntax: !removerole{@username} {Rank Name}
 * Tip: Ranks are Case Sensitive!
+
+# Bot Functions
+
+## [Anti-Advertisement]
+* Trigger: discord.gg / link.clashroyale.com/invite/clan
+* Result: Removes any links that contain such url(there are exceptions for our own links)
+
+## [Delete Messages]
+* Trigger: !
+* Result: Any command that starts with ! is removed after 2seconds
+
+## [Private-Messaging]
+* Trigger: On Server Enter
+* Result: User receives direct message by the bot
+
+## [On User Enter/Leave]
+* Trigger: User Joining/Leaving the server
+* Result: Welcome message for new users / Logging for user that left in "logger_leave" channel
+
+## [Command Logger]
+* Trigger: !
+* Result: Logs any message that contains ! as first character
