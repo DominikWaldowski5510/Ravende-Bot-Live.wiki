@@ -23,7 +23,7 @@
 
 ## [Clear Messages]
 * Command: !clear
-* Syntax: !rule {amount}
+* Syntax: !clear{amount}
 * Tip: Range has to be between 1 to 100 and cant be older than 14 days. Restricted to Moderators + Administrators
 
 ## [Give Role]
