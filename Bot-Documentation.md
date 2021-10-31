@@ -114,3 +114,8 @@
 ## [Command Logger]
 * Trigger: !
 * Result: Logs any message that contains ! as first character
+
+## [Automatic Points]
+* Trigger: 6 Hours
+* Result: Every 6 hours user retrieves 50 points towards their user profile.
+
