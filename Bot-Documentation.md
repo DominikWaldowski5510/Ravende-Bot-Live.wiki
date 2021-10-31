@@ -36,6 +36,12 @@
 * Syntax: !removerole{@username} {Rank Name}
 * Tip: Ranks are Case Sensitive! - Restricted based on your role.
 
+## [Update Tags]
+* Command: !updatetag
+* Syntax: !updatetag
+* Alt: !ut
+* Tip: Adds tags to user/ New users now by default receive tags.(tags include: Cosmetics/Games/Other)
+
 # Bot Commands User Profile
 
 ## [Create Profile]
