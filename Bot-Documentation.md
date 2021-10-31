@@ -99,6 +99,11 @@
 
 # Bot Commands Shop System
 
+## [Buy]
+* Command: !buy
+* Syntax: !buy {Role Name}
+* Tip: (Case sensitive, do not use @ symbol for the role just the name.
+
 # Bot Functions
 
 ## [Anti-Advertisement]
