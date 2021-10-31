@@ -36,7 +36,7 @@
 * Syntax: !removerole{@username} {Rank Name}
 * Tip: Ranks are Case Sensitive! - Restricted based on your role.
 
-# Bot Commands Utilities
+# Bot Commands User Profile
 
 ## [Create Profile]
 * Command: !pcreate
@@ -90,6 +90,8 @@
 * Syntax: !psetbalance{username} {amount}
 * Alt: !pset, !psetb
 * Tip: Sets balance to existing amount, Administrator only command.
+
+# Bot Commands Shop System
 
 # Bot Functions
 
