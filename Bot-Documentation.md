@@ -75,7 +75,7 @@
 
 ## [Add Sex]
 * Command: !psex
-* Syntax: !pregion {Sex Name}
+* Syntax: !psex {Sex Name}
 * Alt: !paddsex, !ps
 * Tip: Acceptible regions are M, F, O
 
